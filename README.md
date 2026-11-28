@@ -4,6 +4,7 @@ A full-stack web application designed for students and study groups to manage co
 
 ## Live Deployment
 - **Frontend & API (Vercel):** https://gradeflow-tau.vercel.app
+- **API Documentation (Swagger):** https://gradeflow-tau.vercel.app/docs
 
 ## Tech Stack
 - **Frontend:** React, TypeScript, Vite
@@ -17,23 +18,23 @@ A full-stack web application designed for students and study groups to manage co
 - **Shared Study Groups & Scoped RBAC:** Create study groups, invite members, and enforce granular permissions (`owner`, `editor`, `viewer`) with `403 Forbidden` protection on unauthorized actions.
 - **Admin Dashboard:** Platform-wide statistics, user management (role updates, ban/unban), content moderation, and audit logging.
 
-## Seeded Test Accounts (Demo Only)
-> **Note:** All accounts below use demo credentials seeded for evaluation.
+## Test Accounts & Shared Study Group
+> **Note:** Account passwords are provided only in the submission form and PDF report, not in this README.
 
-### Admin Accounts
-| Email | Password | Role |
-| :--- | :--- | :--- |
-| `student01@example.com` | `123456` | `admin` |
-| `student02@example.com` | `123456` | `admin` |
+### User IDs & Roles
+| User ID / Email | Role |
+| :--- | :--- |
+| `student01@example.com` | `admin` |
+| `student02@example.com` | `admin` |
+| `user01@example.com` | `user` |
+| `user02@example.com` | `user` |
+| `user03@example.com` | `user` |
 
-### Standard User Accounts
-| Email | Password | Role |
-| :--- | :--- | :--- |
-| `student03@example.com` | `123456` | `user` |
-| `student04@example.com` | `123456` | `user` |
-| `student05@example.com` | `123456` | `user` |
-
-*(Verify the exact seeded emails and passwords in `backend/main.py` around line 66 before pushing.)*
+### Shared Study Group (Mixed Permissions)
+- **Group Name:** `CSE309 Study Group`
+- **Owner (`student01@example.com`):** Full control (manage members, rename/delete group, edit all tasks)
+- **Editor (`user01@example.com`):** Create and update group tasks
+- **Viewer (`user02@example.com`):** Read-only access to group tasks
 
 ## Local Setup Instructions
 
